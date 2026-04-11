@@ -1,2 +1,2 @@
 # tutorial06
-Tutorial 06
+Tutorial on SLIP models and time integration.
